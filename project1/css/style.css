@@ -1,0 +1,151 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    background-color: #fc8019;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    height: 50px;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header ul li {
+    cursor: pointer;
+    font-weight: 500;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+header ul li:hover {
+    color: #ffef0d;
+}
+
+/* Main Section */
+main {
+    height: calc(100vh - 160px);
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../img/bg.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Logo inside main */
+main img {
+    width: 350px;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease;
+}
+
+/* Heading */
+main p {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Inputs */
+main input {
+    width: 320px;
+    max-width: 90%;
+    padding: 14px 15px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    animation: slideUp 1s ease;
+}
+
+main input:focus {
+    box-shadow: 0 0 0 2px #fc8019;
+}
+
+/* Footer */
+footer {
+    background-color: #fc8019;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 15px;
+    }
+
+    main p {
+        font-size: 24px;
+    }
+}
